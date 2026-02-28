@@ -1,0 +1,41 @@
+.create-post-page {
+  flex-direction: column;
+  gap: 1.25rem;
+
+  label {
+    background-color: rgb(28, 28, 28);
+    padding: 0.675rem 1rem;
+    border-radius: 0.25rem;
+    cursor: pointer;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 0.875rem;
+    text-align: center;
+
+    .preview-image {
+      height: 4rem;
+    }
+  }
+
+  .caption-input {
+    min-height: 12rem;
+    border: none;
+    outline: none;
+    background-color: rgb(28, 28, 28);
+    color: whitesmoke;
+    padding-inline: 1rem;
+    padding-block: 0.75rem;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 0.5rem;
+    font-size: 0.875rem;
+    resize: none;
+
+    &::-webkit-scrollbar {
+      width: 0.5rem;
+    }
+
+    &::-webkit-scrollbar-thumb {
+      background-color: rgba(255, 255, 255, 0.1);
+      border-radius: 0.25rem;
+    }
+  }
+}

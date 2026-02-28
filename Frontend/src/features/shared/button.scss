@@ -1,0 +1,29 @@
+.button {
+  border: none;
+  outline: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+
+  &.primary-button {
+    background-color: #0281d5;
+    color: whitesmoke;
+    padding-inline: 1rem;
+    padding-block: 0.675rem;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+  }
+
+  &.secondary-button {
+    background-color: #111;
+    color: #668ef5;
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.5rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+  }
+
+  &:active {
+    transform: scale(0.98);
+  }
+}
